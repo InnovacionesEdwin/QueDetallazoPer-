@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qué Detallazo Perú · Regalos y sorpresas que enamoran</title>
+  <meta name="description" content="Desayunos sorpresa, flores, boxes y regalos personalizados con delivery en Perú. Pide tu detallazo por WhatsApp.">
+  <meta name="theme-color" content="#7a1f3d">
+
+  <!-- Open Graph (vista previa al compartir en redes) -->
+  <meta property="og:title" content="Qué Detallazo Perú 🎁">
+  <meta property="og:description" content="Regalos y sorpresas que enamoran. Pide por WhatsApp.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos (en orden: variables → base → componentes → secciones → responsive) -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============ ANUNCIO SUPERIOR ============ -->
+  <div class="announcement" id="announcement">
+    <div class="announcement__track" id="announcementTrack"></div>
+  </div>
+
+  <!-- ============ MENÚ ============ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Principal">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon">🎁</span>
+        <span class="logo__text">Qué <em>Detallazo</em></span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li class="nav__indicator" id="navIndicator" aria-hidden="true"></li>
+        <!-- Se genera desde js/data.js -->
+      </ul>
+
+      <div class="nav__actions">
+        <a class="btn btn--primary btn--sm btn--shine" data-wa href="#" target="_blank" rel="noopener">Pedir ahora</a>
+        <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Menú móvil a pantalla completa -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu__links" id="mobileLinks"></ul>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary" data-wa href="#" target="_blank" rel="noopener">💬 Escríbenos por WhatsApp</a>
+      <a class="mobile-menu__ig" data-ig href="#" target="_blank" rel="noopener">@quedetallazoperu</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__particles" id="particles" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <span class="tag">✨ Regalos & sorpresas · Perú</span>
+          <h1 class="hero__title">
+            El regalo perfecto
+            <span class="hero__rotator">para <span id="rotator" class="script">tu amor</span></span>
+          </h1>
+          <p class="hero__text">
+            Convertimos cualquier día en un <strong>detallazo</strong>: desayunos sorpresa, flores, boxes y regalos personalizados,
+            armados a mano y entregados en la puerta.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg btn--shine" data-wa href="#" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-whatsapp"/></svg> Quiero mi detallazo
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#catalogo">Ver catálogo</a>
+          </div>
+          <ul class="hero__perks">
+            <li>🚚 Delivery a domicilio</li>
+            <li>💌 Tarjeta personalizada</li>
+            <li>⏰ Entrega puntual</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero__ring"></div>
+          <div class="hero__blob"></div>
+          <svg class="hero__gift" viewBox="0 0 200 210" aria-hidden="true">
+            <defs>
+              <linearGradient id="gBox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf5"/><stop offset="1" stop-color="#fbe2e7"/></linearGradient>
+              <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8c27a"/><stop offset="1" stop-color="#b9842c"/></linearGradient>
+            </defs>
+            <rect x="30" y="95" width="140" height="100" rx="12" fill="url(#gBox)"/>
+            <rect x="22" y="70" width="156" height="34" rx="9" fill="#fbe9ec"/>
+            <rect x="90" y="70" width="20" height="125" fill="url(#gGold)"/>
+            <path d="M100 70c-12-32-52-42-52-15 0 18 34 15 52 15zM100 70c12-32 52-42 52-15 0 18-34 15-52 15z" fill="url(#gGold)"/>
+            <circle cx="100" cy="70" r="10" fill="#a87a28"/>
+            <path d="M60 140 q6-8 12 0 q6 8 -12 18 q-18-10-12-18 q6-8 12 0z" fill="#e88aa0" transform="translate(-6,0)"/>
+          </svg>
+          <div class="floating-card floating-card--1">💝 Hecho con amor</div>
+          <div class="floating-card floating-card--2">🌹 100% personalizado</div>
+          <div class="floating-card floating-card--3">🎈 Globos & flores</div>
+        </div>
+      </div>
+      <a href="#beneficios" class="scroll-hint" aria-label="Bajar"><span></span></a>
+    </section>
+
+    <!-- ============ BENEFICIOS ============ -->
+    <section class="perks" id="beneficios">
+      <div class="container perks__grid" id="perksGrid"></div>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Nuestros detalles</span>
+          <h2>Elige el <span class="script">detallazo</span> ideal</h2>
+          <div class="ornament" aria-hidden="true">❦</div>
+          <p>Todos se pueden personalizar con nombres, fotos, colores y un mensaje especial.</p>
+        </header>
+        <div class="filters" id="filters" role="tablist"></div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <!-- ============ OCASIONES ============ -->
+    <section class="section occasions" id="ocasiones">
+      <svg class="wave wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 360 100 1080 -20 1440 40 V0 H0Z"/></svg>
+      <div class="container">
+        <header class="section-head section-head--light" data-reveal>
+          <span class="eyebrow">Para cada momento</span>
+          <h2>¿Qué <span class="script">celebramos</span> hoy?</h2>
+          <div class="ornament" aria-hidden="true">❦</div>
+          <p>Toca una ocasión y te ayudamos a elegir por WhatsApp.</p>
+        </header>
+        <div class="occasions__grid" id="occasionsGrid"></div>
+      </div>
+      <svg class="wave wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 360 -20 1080 100 1440 40 V80 H0Z"/></svg>
+    </section>
+
+    <!-- ============ CÓMO PEDIR ============ -->
+    <section class="section" id="como-pedir">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Fácil y rápido</span>
+          <h2>Pide en <span class="script">3 pasos</span></h2>
+          <div class="ornament" aria-hidden="true">❦</div>
+        </header>
+        <ol class="steps" id="steps"></ol>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section section--soft" id="galeria">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Inspírate</span>
+          <h2>Nuestros <span class="script">detallazos</span></h2>
+          <div class="ornament" aria-hidden="true">❦</div>
+          <p>Mira todos nuestros trabajos en Instagram.</p>
+        </header>
+        <div class="gallery" id="gallery"></div>
+        <div class="center mt">
+          <a class="btn btn--ig" data-ig href="#" target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-instagram"/></svg> Síguenos @quedetallazoperu
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Resolvemos tus <span class="script">dudas</span></h2>
+          <div class="ornament" aria-hidden="true">❦</div>
+        </header>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL + CUENTA REGRESIVA ============ -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <div class="cta__sparkles" aria-hidden="true"></div>
+          <span class="tag tag--light" id="countdownLabel">🎄 Faltan para Navidad</span>
+          <div class="countdown" id="countdown">
+            <div><strong data-cd="d">00</strong><span>días</span></div>
+            <div><strong data-cd="h">00</strong><span>horas</span></div>
+            <div><strong data-cd="m">00</strong><span>min</span></div>
+            <div><strong data-cd="s">00</strong><span>seg</span></div>
+          </div>
+          <h2>Separa tu detallazo <span class="script">hoy</span></h2>
+          <p>Los cupos para fechas especiales se llenan rápido. Escríbenos y asegura tu entrega.</p>
+          <div class="hero__ctas center">
+            <a class="btn btn--white btn--lg btn--shine" data-wa href="#" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-whatsapp"/></svg> Reservar por WhatsApp
+            </a>
+            <a class="btn btn--outline-light btn--lg" data-tel href="#">📞 Llamar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo logo--light"><span class="logo__icon">🎁</span><span class="logo__text">Qué <em>Detallazo</em></span></a>
+        <p class="footer__tagline">Regalos y sorpresas que enamoran, hechos a mano en Perú.</p>
+      </div>
+      <div>
+        <h4>Navega</h4>
+        <ul class="footer__links" id="footerLinks"></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer__links">
+          <li><a data-wa href="#" target="_blank" rel="noopener">💬 WhatsApp <span data-phone-label></span></a></li>
+          <li><a data-tel href="#">📞 Llamar</a></li>
+          <li><a data-ig href="#" target="_blank" rel="noopener">📸 Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> Qué Detallazo Perú · Hecho con 💝</p>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOTANTE ============ -->
+  <div class="wa-float" id="waFloat">
+    <div class="wa-float__bubble" id="waBubble">
+      <button class="wa-float__close" id="waClose" aria-label="Cerrar">×</button>
+      <strong>¡Hola! 👋</strong>
+      <p>¿Te ayudo a armar tu detallazo?</p>
+    </div>
+    <a class="wa-float__btn" data-wa href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg class="icon"><use href="#i-whatsapp"/></svg>
+    </a>
+  </div>
+
+  <!-- Volver arriba -->
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <!-- ============ ICONOS SVG (reutilizables con <use href="#id">) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  </svg>
+
+  <!-- Scripts (en orden: configuración → datos → componentes → app) -->
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
